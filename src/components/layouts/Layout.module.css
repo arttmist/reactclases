@@ -1,7 +1,22 @@
-.titulo {
-color: #300e8f;
+.mainWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  background-color: #f8c5eb;
 }
 
-.productos {
-color: #300e8f;
+.content {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3.5rem 2rem;
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 2rem 1.25rem;
+  }
 }

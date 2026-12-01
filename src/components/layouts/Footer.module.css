@@ -1,70 +1,57 @@
 .footer {
-background-color: #1e293b;
-color: #ffffff;
-padding: 2rem 1rem;
-display: flex;
-flex-direction: column;
-align-items: center;
-gap: 2rem;
-border-top: 2px solid #334155;
+  margin-top: auto;
+  border-top: 1px solid var(--clr-border);
+  padding: 3rem 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  background-color: var(--clr-bg);
+  background-color: #E2006E;
 }
 
-.empresaInfo {
-text-align: center;
+.footerNav {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  padding: 0;
+  margin: 0;
 }
 
-.empresaInfo h3 {
-margin-bottom: 0.5rem;
-color: #38bdf8;
+.footerItem {
+  display: inline-block;
 }
 
-.equipoSeccion {
-width: 100%;
-max-width: 900px;
-text-align: center;
+.footerLink {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--clr-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: black;
 }
 
-.equipoSeccion h4 {
-margin-bottom: 1rem;
-font-size: 1.2rem;
+.copyrightContainer {
+  text-align: center;
 }
 
-.tarjetasGrid {
-display: flex;
-justify-content: center;
-gap: 1.5rem;
-flex-wrap: wrap;
+.copyright {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--clr-muted);
+  color: black  ;
 }
 
-.tarjeta {
-background-color: #334155;
-padding: 1rem;
-border-radius: 8px;
-width: 200px;
-text-align: center;
-box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+.brand {
+  font-family: var(--font-serif);
+  color: var(--clr-text);
+  font-size: 0.85rem;
 }
 
-.avatar {
-width: 70px;
-height: 70px;
-border-radius: 50%;
-margin-bottom: 0.5rem;
-object-fit: cover;
-}
-
-.tarjeta h5 {
-margin: 0.5rem 0 0.2rem 0;
-font-size: 1rem;
-}
-
-.puesto {
-font-size: 0.85rem;
-color: #94a3b8;
-margin-bottom: 0.4rem;
-}
-
-.contacto {
-font-size: 0.75rem;
-color: #38bdf8;
+@media (max-width: 600px) {
+  .footerNav {
+    flex-direction: column;
+    gap: 1rem;
+    align-items: center;
+  }
 }

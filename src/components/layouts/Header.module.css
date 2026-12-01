@@ -1,8 +1,222 @@
-.header {
-display: flex;
-justify-content: space-between;
-align-items: center;
-padding: 1rem 2rem;
-background-color: #0f172a;
-color: #ffffff;
+.headerWrapper {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #E2006E;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e3e5e9;
+}
+
+.headerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.5rem;
+}
+
+.brandSection {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brandLogo {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 800;
+  font-size: 2.5rem;
+  letter-spacing: 0.20em;
+  text-decoration: none;
+  line-height: 1;
+  color: #f1a5e1;
+}
+
+.centerSection {
+  display: flex;
+  align-items: center;
+}
+
+/* Contenedor del buscador */
+.searchForm {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 260px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 8px 34px 8px 14px;
+  font-size: 0.92rem;
+  color: #031c3f;
+  background-color: #f1a5e1;
+  border: 1px solid #f1a5e1;
+  border-radius: 999px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.searchInput::placeholder {
+  color: #000000;
+}
+
+.searchInput:focus {
+  background-color: #ffffff;
+  border-color: #111827;
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.12);
+}
+
+.clearButton {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #6b7280;
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 50%;
+  line-height: 1;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.clearButton:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+/* Zona derecha: Auth + Carrito */
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.authGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem; /* Separa el Panel, el saludo y el botón Cerrar Sesión */
+}
+
+.greeting {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: #000000;
+  white-space: nowrap;
+}
+
+.panelLink {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #111827;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: #f3f4f6;
+  transition: background-color 0.2s ease;
+}
+
+.panelLink:hover {
+  background-color: #e5e7eb;
+}
+
+.logoutBtn {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.logoutBtn:hover {
+  background-color: #fef2f2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+.loginBtn {
+  padding: 7px 14px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #111827;
+  border-radius: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.loginBtn:hover {
+  background-color: #374151;
+}
+
+/* Carrito */
+.cartLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: 6px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.cartLink:hover {
+  background-color: #c35bc7;
+}
+
+.cartIcon {
+  font-size: 1.3rem;
+}
+
+.cartBadge {
+  position: absolute;
+  top: -2px;
+  right: -4px;
+  background-color: #111827;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsividad */
+@media (max-width: 900px) {
+  .headerContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.85rem 1.25rem;
+  }
+
+  .searchForm {
+    order: 3;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .headerContainer {
+    padding: 0.85rem 1rem;
+  }
+
+  .authGroup {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+  }
 }

@@ -1,27 +1,29 @@
+import { Link } from 'react-router-dom';
 import styles from './Nav.module.css';
 
 const Nav = () => {
-return (
+
+  return (
     <nav className={styles.navContainer}>
-    <ul className={styles.navList}>
+      <ul className={styles.navList}>
         <li>
-        <a to="/tecnologia" className={styles.navLink}>
-        Electronicos
-        </a>
-        </li>
-        <li>
-        <a to="/moda" className={styles.navLink}>
-            Ropa
-        </a>
-        </li>
-        <li>
-        <a to="/moda" className={styles.navLink}>
+          <Link to="/accesorios" className={styles.navLink}>
             Accesorios
-        </a>
+          </Link>
         </li>
-    </ul>
+        <li>
+          <Link to="/ropa" className={styles.navLink}>
+          Ropa
+          </Link>
+        </li>
+        <li>
+          <Link to="/otros" className={styles.navLink}>
+            Otros
+          </Link>
+        </li>
+      </ul>
     </nav>
-);
+  );
 }
 
 export default Nav;

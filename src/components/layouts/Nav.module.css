@@ -1,39 +1,29 @@
 .navContainer {
-display: flex;
-justify-content: center; 
+  display: flex;
+  align-items: center;
 }
 
 .navList {
-display: flex;
-flex-direction: column;
-align-items: center;
-gap: 2rem; 
-list-style: none;
-padding: 0;
-margin: 0;
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
 }
 
 .navLink {
-color: #300e8f; 
-font-size: 1.5rem; 
-font-weight: 500;
-text-decoration: none;
-transition: color 0.2s, text-decoration 0.2s;
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--clr-muted);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: var(--transition-smooth);
+  color:rgb(0, 0, 0)
 }
 
 .navLink:hover {
-color: #773cd6;
-text-underline-offset: 4px;
-}
-
-/* Media Query para Escritorio (md: en Tailwind suele ser 768px) */
-@media (min-width: 768px) {
-.navList {
-    flex-direction: row;
-    gap: 2.5rem; 
-}
-
-.navLink {
-    font-size: 1.125rem; 
-}
+  color: var(--clr-text);
+  background-color: rgba(121, 8, 83, 0.04);
 }
